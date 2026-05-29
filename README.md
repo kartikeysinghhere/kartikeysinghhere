@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" width="100%">
+<img src="./Gemini_Generated_Image_xhxuydxhxuydxhxu....png" width="100%">
 
 # Hi 👋 I'm Kartikey Singh
 
