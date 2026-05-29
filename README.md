@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./Gemini_Generated_Image_xhxuydxhxuydxhxu....png" width="100%">
+<img src="./C:\Users\ASUS\Downloads\Gemini_Generated_Image_xhxuydxhxuydxhxu.png" width="100%">
 
 # Hi 👋 I'm Kartikey Singh
 
