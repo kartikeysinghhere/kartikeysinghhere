@@ -1,6 +1,6 @@
-<div align="center">
+<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/12e7c430-d727-4a0d-9dbf-ada07b8a7236" /><div align="center">
 
-<img src="./C:\Users\ASUS\Downloads\Gemini_Generated_Image_xhxuydxhxuydxhxu.png" width="100%">
+<img src="./Gemini_Generated_Image_xhxuydxhxuydxhxu.png" width="100%">
 
 # Hi 👋 I'm Kartikey Singh
 
