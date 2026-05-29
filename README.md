@@ -1,4 +1,4 @@
-<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/12e7c430-d727-4a0d-9dbf-ada07b8a7236" /><div align="center">
+<div align="center">
 
 <img src="./Gemini_Generated_Image_xhxuydxhxuydxhxu.png" width="100%">
 
@@ -43,3 +43,6 @@ AI-powered education platform for students.
 ## 🎯 Goal
 
 Building useful AI products and learning every day.
+
+---
+⭐ Always learning, always building.
