@@ -4,7 +4,7 @@
 
 ### Building the Future with AI
 
-HackAlert • EduVerse • Python • AI • Cybersecurity
+HackAlert • EduVerse • Python • AI 
 
 </div>
 
